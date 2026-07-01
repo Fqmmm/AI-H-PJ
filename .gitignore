@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Model weights
+*.pth
+*.npz
+*.crfsuite
+*.ckpt
+*.pkl
+*.pickle
+
+# System
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Dataset
+AI-H-PJ1/train/
+AI-H-PJ1/test_data/
+
+# Virtual environment
+venv/
+.venv/
+env/
