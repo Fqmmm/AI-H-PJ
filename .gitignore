@@ -19,9 +19,11 @@ Thumbs.db
 .vscode/
 .idea/
 
-# Dataset
-AI-H-PJ1/train/
-AI-H-PJ1/test_data/
+# Dataset (ignore images, keep directory structure via .gitkeep)
+AI-H-PJ1/train/*
+!AI-H-PJ1/train/**/.gitkeep
+AI-H-PJ1/test_data/*
+!AI-H-PJ1/test_data/**/.gitkeep
 
 # Virtual environment
 venv/
